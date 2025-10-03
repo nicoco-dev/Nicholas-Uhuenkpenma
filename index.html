@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<!--The Doctype tells the browswer this is a html library-->
+<html lang="en">
+  <!--The html is the second element after doctype, an the attribute lang is the language of your webpage-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Nicholas Uhuenkpenma">
+        <meta name="description" content="This page contains all the things i am learning how to create as i learn Html.">
+      <title>My first web page</title>
+      <link rel="icon" href="img/thumb-2.png" type="image/x-icon">
+      <link rel="stylesheet" href="main.css" type="text/css">
+    </head>
+ 
+    <body>
+        <header>
+          <h1>My Goals for the Year</h1>
+
+        <!--is important that you label your nav if you have morethan one nav per page. a Nav as a subheading (h2) the attribute will be aria-labelledby(h2 id which is to say the h2 most have an id attribute linking the Nav and h2 together for screen readers)-->
+          <nav aria-label="primary-navigator">
+            <ul>
+              <li>
+                <a href="#html">Learning HTML</a>
+              </li>
+              <li>
+                <a href="#vacation">planning a vacation</a>
+              </li>
+              <li>
+                <a href="#contact">Contact me</a>
+              </li>
+            </ul>
+          </nav>
+        </header>
+
+        <hr>
+  <main>
+    <article id="html">
+        <h2>I'm ready to learn HTML!</h2>
+        <p>This is my first web page.</p>
+        <section>
+          <h3>HTML5</h3>
+        <img src="img/html_logo_300x300.png" alt="HTML5 Logo" title="I am learning HTML5" width="300" height="300">
+    <!--the figure and figcaption goes hand in hand to describe what the image is for, it as a uniqe way of displaying. and you can also add p tag-->
+        <figure>
+          <figcaption>An Example Of HTML5</figcaption>
+          <p>
+            <!--the code is used to write a code in web page and for the entity &lt; and &gt: stands for lessthan and greaterthan-->
+            <code>&lt;h1&gt;Hello Wold!&lt;/h1&gt;</code>
+          </p>
+        </figure>
+        </section>
+
+        <section>
+        <h3>My daily schedule</h3>
+        <p>Let me tell you how:</p>
+            <p><br>&nbsp;&nbsp;&nbsp;...I learn more about web dev.</p>
+          <ol>
+            <li>...I plan out my schedule.</li>
+            <li>...I use resources from <abbr title="Mozilla Developer Network">
+              <a href="https://developer.mozilla.org" target="_blank">
+                MDN</a>
+            </abbr>.</li>
+          </ol>
+          <aside>
+            <details>
+              <summary>Guess the <mark>number of hours</mark> I code a day</summary>
+              <p>I start at <time datetime="08:00">8 am</time> and I write code for <time datetime="PT3H">3 hours</time> every morning.</p>
+            </details>
+          </aside>
+          <br>
+          <table>
+            <caption>My Daily schedule</caption>
+            <thead>
+            <tr>
+              <th>&nbsp;</th>
+              <th scope="col">Time</th>
+              <th scope="col">Activity</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <th scope="row">Morning</th>
+              <td>
+                <time datetime="09:00">9:00am</time>-<time datetime="11:00">11:00am</time>
+              </td>
+              <td>Write Code</td>
+            </tr>
+            <tr>
+              <th scope="row">Break</th>
+              <td>
+                <time datetime="11:00">11:00am</time>-<time datetime="12:00">12:00pm</time>
+              </td>
+                <td>Eat Lunch</td>
+            </tr>
+            <tr>
+              <th scope="row">Afternoon</th>
+              <td>
+                <time datetime="12:00">12:00pm</time>-<time datetime="17:00">5:00pm</time>
+              </td>
+                <td>Study for other courses</td>
+            </tr>
+            <tr>
+              <th scope="row">Evening</th>
+              <td rowspan="2">All Other Time</td>
+              <td>Free Time</td>
+            </tr>
+            <tr>
+              <th scope="row">Night</th>
+              <td>Sleep</td>
+            </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">And that's what i do every day,5 days a week. Just eat, sleep, code ..and recharge!</td>
+              </tr>
+            </tfoot>
+          </table>
+          </section>
+        </article>
+
+        <hr>
+
+    <article id="vacation">
+
+        <h2>I am also planning a vacation</h2>
+        <p>I've been working hard and <em>really need a getaway </em></p>
+        <p>I live in <abbr title="Kansas">KS</abbr> so I want to visit a beach.</p>
+
+    <section>
+        <h3>Places I'd Like to visit</h3>
+      <ul>
+        <li>
+          <p>I've heard good things about the caribbean.</p>
+          <figure>
+              <img src="img/caribbean.jpg" alt="Caribbean Beach" title="I want to visit a caribbean beach."
+              width="400" height="225" loading="lazy">
+              <figcaption>
+                Caribbean Beach Getaway
+              </figcaption>
+          </figure>
+        </li>
+        <li>
+          <p>I've heard good things about going here:</p>
+         <address>
+            13 Ozigbo street, off ekewan road
+            Benin city, edo state Nigeria<br>
+         </address>
+         <figure>
+         <img src="img/vacation.jpg" alt="cancun vacation" title="it's 5 o'clock somewhere!" width="400" height="267" loading="lazy">
+         <figcaption>
+          A Caribbean Vacation Image
+         </figcaption>
+         </figure>
+        </li>
+      </ul>
+    </section>
+       <!--TODO:Add more places-->
+       <section>
+        <h3>Places I want to avoid</h3>
+        <!--dl-dt-dd This is description list which comes was a description T and description details these html sematics tags describe information in a unieq display -->
+        <dl>
+            <dt>North pole</dt>
+            <dd>I heard this is <strong>cold!</strong></dd>
+
+            <dt>South pole</dt>
+            <dd>This is also cold.</dd>
+    
+
+            <dt>Mountain Tops</dt>
+            <dd>These are also cold.</dd>
+        </dl>
+        </section>
+     </article>
+
+     <hr>
+
+     <article id="contact">
+          <h2>Contact Me</h2>
+          <p>I'd really like to hear from you!</p>
+
+          <form action="https://httpbin.org/get" method="get">
+             <fieldset>
+              <legend>Personal Info</legend>
+            <p>
+             <label for="firstName">First Name:</label>
+             <input type="text" name="firstName" id="firstName" placeholder="Jane" 
+             autocomplete="on" required autofocus>
+           </p>
+           <p>
+            <label for="lastName">Last Name:</label>
+            <input type="text" name="lastName" id="lastName" placeholder="Doe" 
+            autocomplete="on" required>
+           </p>
+           <p>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="your secret" required>
+           </p>
+           <p>
+            <label for="email">Enter Email:</label>
+            <input type="email" id="email" placeholder="type email">
+           </p>
+           <p>
+              <label for="phone">Phone:</label>
+              <input type="tel" name="phone" id="phone" placeholder="5555555555"
+              pattern="[0-9]{3}[0-9]{3}[0-9]{4}" required>
+           </p>
+           <p>
+              <label for="decade">Favorite Decade:</label>
+              <input type="number" name="decade" id="decade" min="1950" max="2025" step="1" value="1980">
+           </p>
+     <p>
+      <label for="coffee">Favorite Coffee:</label>
+      <select name="coffee" id="coffee" multiple size="5">
+        <optgroup label="Coffees">
+          <option value="regular coffee">Regular Coffee</option>
+          <option value="iced coffee">iced Coffee</option>
+        </optgroup>
+       <optgroup label="Espresso Drink">
+         <option value="latte" selected>Latte</option>
+         <option value="cappuccino">Cappuccino</option>
+         <option value="cortado">Cortado</option>
+         <option value="americano">Americano</option>
+       </optgroup>
+        <option value="others">Other</option>
+      </select>
+     </p>
+     <!-- <p>
+      (diffrent type of input that can handle similar data presentation)
+      <label for="coffee">Favorite Coffee:</label>
+      <input type="text" name="coffee" id="coffee" list="coffee-list">
+      <datalist id="coffee-list">
+        <option value="coffee">
+        <option value="latte">
+        <option value="cappuccino">
+        <option value="americano">
+        <option value="cortado">
+        <option value="espresso">
+        <option value="other">
+      </datalist>
+    </p> -->
+    </fieldset>
+    <fieldset>
+      <legend>What is your Favorite food?</legend>
+      <p>
+        <input type="radio" name="food" id="tacos" value="tacos">
+        <label for="tacos">Tacos</label>
+      </p>
+      <p>
+        <input type="radio" name="food" id="pizza" value="pizza">
+        <label for="pizza">Pizza</label>
+      </p>
+      <p>
+        <input type="radio" name="food" id="other" value="other">
+        <label for="other">Other</label>
+      </p>
+    </fieldset>
+
+    <br>
+    <fieldset>
+      <legend>Do you have a Pets?</legend>
+      
+    <p>
+      <input type="checkbox" name="pet" id="dog" value="dog">
+      <label for="dog">Dog</label>
+    </p>
+    <p>
+      <input type="checkbox" name="pet" id="cat" value="cat">
+      <label for="cat">Cat</label>
+    </p>
+    <p>
+      <input type="checkbox" name="pet" id="fish" value="fish">
+      <label for="fish">Fish</label>
+    </p>
+    <p>
+      <input type="checkbox" name="pet" id="otherpet" value="otherpet">
+      <label for="otherpet">Other</label>
+    </p>
+    </fieldset>
+    <fieldset>
+      <legend>Send Me A Note</legend>
+      <label for="message">Your message:</label>
+      <br>
+      <textarea name="message" id="message" cols="30" rows="10" placeholder="type your message here"></textarea>
+    </fieldset>
+
+    <br>
+    <button type="submit">Submit</button>
+    <button type="submit" formaction="https://httpbin.org/post" formmethod="post">Post</button>
+    <button type="reset">Reset</button>     
+     </form>
+    </article>
+</main>
+
+        <hr>
+        <footer>
+          <p>
+            &lt;&lt;&lt; &copy; <a href="about.html">Nicholas Uhuenkpenma</a>&gt;&gt;&gt;
+          </p>
+          <p>
+            <a href="#">Back to Top</a>
+          </p>
+        </footer>
+    </body>
+</html>
